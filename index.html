@@ -90,6 +90,8 @@ table.two tbody th{background:var(--sea2);font-weight:700;white-space:nowrap}
 .person b{display:block;font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:1.25rem;line-height:1.3}
 .person small{display:block;color:var(--c);font-weight:700;font-size:.85rem;line-height:1.5}
 .who{display:block;font-size:.92rem;line-height:1.65;margin-top:.3rem}
+.person{grid-template-columns:1fr}.photo{min-height:0;border-right:0;border-bottom:1px solid var(--rule)}.photo img{display:block;width:100%;height:auto}
+.strips{display:grid;gap:.6rem;margin-top:1rem}.strips figure{margin:0}.strips img{display:block;width:100%;height:auto}.strips figcaption{font-size:.85rem;color:var(--c,#cbd);padding:.2rem 0}
 @media (max-width:700px){.people{grid-template-columns:1fr}}
 
 .stats4{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem;margin:1.2rem 0}
@@ -205,6 +207,22 @@ body{text-align:justify}
       <tr><th>수도 마투아</th><td>대원수궁 '별궁'. 곶 셋을 되찾은 뒤에 열립니다</td></tr>
     </tbody>
   </table>
+  <div class="strips">
+<figure><img src="images/places/p01.webp" alt="선샤인 카람볼라 리조트" loading="lazy" width="1280" height="256"><figcaption>선샤인 카람볼라 리조트</figcaption></figure>
+<figure><img src="images/places/p02.webp" alt="로코 어촌" loading="lazy" width="1280" height="256"><figcaption>로코 어촌</figcaption></figure>
+<figure><img src="images/places/p03.webp" alt="활주로" loading="lazy" width="1280" height="256"><figcaption>활주로</figcaption></figure>
+<figure><img src="images/places/p04.webp" alt="로코 언덕 진료소" loading="lazy" width="1280" height="256"><figcaption>로코 언덕 진료소</figcaption></figure>
+<figure><img src="images/places/p05.webp" alt="사탕수수밭과 제당 공장" loading="lazy" width="1280" height="256"><figcaption>사탕수수밭과 제당 공장</figcaption></figure>
+<figure><img src="images/places/p06.webp" alt="카이나 항과 별의 성모 성당" loading="lazy" width="1280" height="256"><figcaption>카이나 항과 별의 성모 성당</figcaption></figure>
+<figure><img src="images/places/p07.webp" alt="해방전선 정글 캠프" loading="lazy" width="1280" height="256"><figcaption>해방전선 정글 캠프</figcaption></figure>
+<figure><img src="images/places/p08.webp" alt="폭포 협곡과 흔들다리" loading="lazy" width="1280" height="256"><figcaption>폭포 협곡과 흔들다리</figcaption></figure>
+<figure><img src="images/places/p09.webp" alt="옛 비행장" loading="lazy" width="1280" height="256"><figcaption>옛 비행장</figcaption></figure>
+<figure><img src="images/places/p10.webp" alt="국영 방송 송신탑" loading="lazy" width="1280" height="256"><figcaption>국영 방송 송신탑</figcaption></figure>
+<figure><img src="images/places/p11.webp" alt="바다와 작은 배" loading="lazy" width="1280" height="256"><figcaption>바다와 작은 배</figcaption></figure>
+<figure><img src="images/places/p12.webp" alt="수도 마투아" loading="lazy" width="1280" height="256"><figcaption>수도 마투아</figcaption></figure>
+<figure><img src="images/places/p13.webp" alt="대원수궁 별궁" loading="lazy" width="1280" height="256"><figcaption>대원수궁 별궁</figcaption></figure>
+</div>
+
 </section>
 
 <section class="sheet" id="factions" data-form="세력">
@@ -222,36 +240,36 @@ body{text-align:justify}
   <div class="group c-a">
 <h3>일류 <small>엘리트 국제용역</small></h3>
 <ul class="people">
-<li class="person"><div class="photo" aria-hidden="true"><span>도</span></div><div class="txt"><b>도만수</b><small>48세</small><span class="who">강력계 반장 출신, 정글에서도 잠복</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>조</span></div><div class="txt"><b>조석호</b><small>36세</small><span class="who">손 씻은 조직 2인자, 당신을 누님으로 모심</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>차</span></div><div class="txt"><b>차서준</b><small>33세</small><span class="who">말 세 마디 전직 특수요원</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>한</span></div><div class="txt"><b>한재민</b><small>34세</small><span class="who">재벌가 의전 실장 출신, 포화 속 우산</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>송</span></div><div class="txt"><b>송길자</b><small>44세</small><span class="who">은퇴를 미룬 저격수</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>권</span></div><div class="txt"><b>권도하</b><small>38세</small><span class="who">전직 정보요원, 계약서 깨알 조항을 다 읽음</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/do-mansu.webp" alt="도만수 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>도만수</b><small>48세</small><span class="who">강력계 반장 출신, 정글에서도 잠복</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/jo-seokho.webp" alt="조석호 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>조석호</b><small>36세</small><span class="who">손 씻은 조직 2인자, 당신을 누님으로 모심</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/cha-seojun.webp" alt="차서준 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>차서준</b><small>33세</small><span class="who">말 세 마디 전직 특수요원</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/han-jaemin.webp" alt="한재민 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>한재민</b><small>34세</small><span class="who">재벌가 의전 실장 출신, 포화 속 우산</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/song-gilja.webp" alt="송길자 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>송길자</b><small>44세</small><span class="who">은퇴를 미룬 저격수</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/kwon-doha.webp" alt="권도하 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>권도하</b><small>38세</small><span class="who">전직 정보요원, 계약서 깨알 조항을 다 읽음</span></div></li>
 </ul>
 </div>
 <div class="group c-b">
 <h3>삼류 <small>복덩이 인력</small></h3>
 <ul class="people">
-<li class="person"><div class="photo" aria-hidden="true"><span>임</span></div><div class="txt"><b>임금호</b><small>31세</small><span class="who">사극 말투, 자칭 섬의 왕손</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>박</span></div><div class="txt"><b>박복만</b><small>54세</small><span class="who">동네 아저씨 취사병, "배곯으면 총도 빗나가"</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>진</span></div><div class="txt"><b>진세훈</b><small>27세</small><span class="who">재벌가 손자, 집안이 보냄</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>고</span></div><div class="txt"><b>고덕구</b><small>23세</small><span class="who">끝까지 안 죽는 막내</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>양</span></div><div class="txt"><b>양혜련</b><small>30세</small><span class="who">화학 선생님 출신 폭파 담당</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>피</span></div><div class="txt"><b>피옥순</b><small>38세</small><span class="who">면허가 수상한 군의관</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/im-geumho.webp" alt="임금호 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>임금호</b><small>31세</small><span class="who">사극 말투, 자칭 섬의 왕손</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/bak-bokman.webp" alt="박복만 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>박복만</b><small>54세</small><span class="who">동네 아저씨 취사병, "배곯으면 총도 빗나가"</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/jin-sehun.webp" alt="진세훈 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>진세훈</b><small>27세</small><span class="who">재벌가 손자, 집안이 보냄</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/go-deokgu.webp" alt="고덕구 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>고덕구</b><small>23세</small><span class="who">끝까지 안 죽는 막내</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/yang-hyeryeon.webp" alt="양혜련 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>양혜련</b><small>30세</small><span class="who">화학 선생님 출신 폭파 담당</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/pi-oksun.webp" alt="피옥순 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>피옥순</b><small>38세</small><span class="who">면허가 수상한 군의관</span></div></li>
 </ul>
 </div>
 <div class="group c-c">
 <h3>섬 사람과 그 밖</h3>
 <ul class="people">
-<li class="person"><div class="photo" aria-hidden="true"><span>레</span></div><div class="txt"><b>레아니</b><small>32세</small><span class="who">해방전선 지도자, 연설이 김</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>로</span></div><div class="txt"><b>로아</b><small>26세</small><span class="who">어부의 딸 게릴라</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>칼</span></div><div class="txt"><b>칼루</b><small>52세</small><span class="who">성당을 지키는 술꾼 '신부'</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>에</span></div><div class="txt"><b>에노</b><small>29세</small><span class="who">진료소 의사, "총은 밖에"</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>호</span></div><div class="txt"><b>호쿠</b><small>56세</small><span class="who">대원수, 훈장 마흔 개</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>마</span></div><div class="txt"><b>마헤</b><small>34세</small><span class="who">별빛 근위대장</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>우</span></div><div class="txt"><b>우진국</b><small>45세</small><span class="who">해돋이종합상사 부장, 늘 웃음</span></div></li>
-<li class="person"><div class="photo" aria-hidden="true"><span>엄</span></div><div class="txt"><b>엄복례</b><small>47세</small><span class="who">복덩이 인력 사장, "물건 좋아"</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/leani-tuari.webp" alt="레아니 투아리 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>레아니</b><small>32세</small><span class="who">해방전선 지도자, 연설이 김</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/loa-keomo.webp" alt="로아 케오모 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>로아</b><small>26세</small><span class="who">어부의 딸 게릴라</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/kalu-manawa.webp" alt="칼루 마나와 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>칼루</b><small>52세</small><span class="who">성당을 지키는 술꾼 '신부'</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/eno-lokale.webp" alt="에노 로칼레 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>에노</b><small>29세</small><span class="who">진료소 의사, "총은 밖에"</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/hoku-pania.webp" alt="호쿠 파니아 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>호쿠</b><small>56세</small><span class="who">대원수, 훈장 마흔 개</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/mahe-nuale.webp" alt="마헤 누알레 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>마헤</b><small>34세</small><span class="who">별빛 근위대장</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/woo-jinguk.webp" alt="우진국 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>우진국</b><small>45세</small><span class="who">해돋이종합상사 부장, 늘 웃음</span></div></li>
+<li class="person"><div class="photo"><img src="images/people/eom-bokrye.webp" alt="엄복례 인물 카드" loading="lazy" width="800" height="547"></div><div class="txt"><b>엄복례</b><small>47세</small><span class="who">복덩이 인력 사장, "물건 좋아"</span></div></li>
 </ul>
 </div>
 
