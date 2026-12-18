@@ -43,6 +43,8 @@ h1.has-logo .tx{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect
 .stats li:first-child{border-left:0}
 .stats b{display:block;font-size:2rem;color:var(--sun)}
 .stats span{font-size:.92rem}
+.thumb{margin:1.8rem auto 0;width:min(100%,19rem)}
+.thumb img{display:block;width:100%;height:auto;border:2px solid var(--rule)}
 
 nav{position:sticky;top:0;z-index:5;background:#08181e;color:var(--sand);margin-bottom:2.4rem;border-bottom:3px solid var(--navy)}
 nav .bar{max-width:64rem;margin:0 auto;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0 .4rem;padding:0 .5rem}
@@ -154,9 +156,10 @@ body{text-align:justify}
 <header>
   <a class="hub" href="https://quinnlee2001.github.io/"><svg viewBox="0 0 20 24" aria-hidden="true"><path d="M2 23V2.5h13V23M1 23h18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square"/><circle cx="11.6" cy="13" r="1.5" fill="currentColor"/></svg>다른 이야기 보기</a>
   <p class="sign">엘리트 국제용역의 팩스 명단</p>
-  <h1 id="ttl"><span class="tx">독재자 몰아낼 용병, 얼굴 보고 고른 건 아닙니다</span></h1>
+  <h1 id="ttl"><span class="tx">독재자 몰아낼 용병, 얼굴 보고 고른 건 아닙니다</span><img src="images/title.webp" alt="" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"></h1>
   <p class="one">내가 고용한 남자들과, 독재자의 섬을 되찾는다.</p>
   <ul class="stats" aria-label="숫자로 보는 작품"><li><b>20</b><span>등장인물</span></li><li><b>11</b><span>연애 가능한 남자</span></li><li><b>10</b><span>엔딩</span></li></ul>
+  <figure class="thumb"><img src="images/thumb.webp" width="1080" height="1620" alt="남자 여섯이 한 명씩 넘어가는 썸네일: 차서준, 한재민, 조석호, 진세훈, 에노 로칼레, 마헤 누알레"></figure>
 </header>
 
 <nav aria-label="목차">
