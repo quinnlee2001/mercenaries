@@ -110,6 +110,7 @@ table.two tbody th{background:var(--sea2);font-weight:700;white-space:nowrap}
 
 .enter{text-align:center}
 .stamp{display:inline-block;margin-top:.6rem;padding:.4rem 1.6rem;font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:1.4rem;color:var(--soft);border:3px double var(--soft);transform:rotate(-2deg);cursor:default}
+.stamp.live{color:var(--sun);border-color:var(--sun);text-decoration:none;cursor:pointer}.stamp.live:hover,.stamp.live:focus-visible{background:rgba(224,144,60,.15)}
 
 footer{max-width:56rem;margin:0 auto;padding:1rem 1rem 3rem;text-align:center;color:var(--soft);font-size:.92rem}
 footer .last{font-family:"Nanum Gothic Coding",monospace;color:var(--sand);font-size:1rem}
@@ -321,8 +322,8 @@ body{text-align:justify}
 
 <section class="sheet enter" data-form="입장">
   <h2>입장</h2>
-  <p>크랙에서 곧 공개합니다. 공개하면 이 단추가 열립니다.</p>
-  <span class="stamp" aria-disabled="true">크랙에서 플레이 · 공개 예정</span>
+  <p id="playNote">크랙에서 곧 공개합니다. 공개하면 이 단추가 열립니다.</p>
+  <span class="stamp" id="playBtn" aria-disabled="true">크랙에서 플레이 · 공개 예정</span>
 </section>
 
 </main>
@@ -334,6 +335,15 @@ body{text-align:justify}
 </footer>
 
 <script>
+/* 공개하면 아래 따옴표 안에 크랙 작품 주소만 넣는다. 비어 있으면 '공개 예정'으로 둔다. */
+var CRACK_URL='';
+(function(){
+  if(!/^https:\/\/crack\.wrtn\.ai\//.test(CRACK_URL))return;
+  var old=document.getElementById('playBtn'),a=document.createElement('a');
+  a.className='stamp live';a.href=CRACK_URL;a.target='_blank';a.rel='noopener';a.textContent='크랙에서 플레이';
+  old.replaceWith(a);
+  var n=document.getElementById('playNote');if(n)n.textContent='크랙에서 공개 중입니다.';
+})();
 (function(){
   var gate=document.getElementById('gate'),go=document.getElementById('goBtn');
   var behind=document.querySelectorAll('header,nav,main,footer');
