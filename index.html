@@ -53,6 +53,7 @@ nav ul{list-style:none;margin:0;padding:0;display:flex;justify-content:center;fl
 nav a{display:block;padding:.55rem .7rem;font-family:"Nanum Myeongjo",serif;font-weight:800;font-size:1rem;text-decoration:none}
 nav a:hover{color:var(--sun)}
 .play{display:inline-block;margin:.35rem 0;padding:.15rem .9rem;font-family:"Nanum Myeongjo",serif;font-weight:700;font-size:.95rem;color:var(--soft);border:1px dashed var(--soft);white-space:nowrap;cursor:default}
+a.play{color:var(--sun);border:1px solid var(--sun);text-decoration:none;cursor:pointer}a.play:hover,a.play:focus-visible{background:rgba(224,144,60,.15)}
 @media (max-width:640px){
   nav .bar{flex-wrap:nowrap;padding:0 .4rem 0 0}
   nav ul{flex:1;min-width:0;flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none}
@@ -179,7 +180,7 @@ body{text-align:justify}
     <li><a href="#bonds">관계</a></li>
     <li><a href="#todo">할 수 있는 일</a></li>
   </ul>
-  <span class="play" aria-disabled="true">공개 예정</span>
+  <a class="play" href="https://crack.wrtn.ai/detail/6b25612df36e229e6d5bc8ab" target="_blank" rel="noopener">크랙에서 플레이</a>
   </div>
 </nav>
 
@@ -323,7 +324,7 @@ body{text-align:justify}
 
 <script>
 /* 공개하면 아래 따옴표 안에 크랙 작품 주소만 넣는다. 비어 있으면 '공개 예정'으로 둔다. */
-var CRACK_URL='';
+var CRACK_URL='https://crack.wrtn.ai/detail/6b25612df36e229e6d5bc8ab';
 (function(){
   if(!/^https:\/\/crack\.wrtn\.ai\//.test(CRACK_URL))return;
   var old=document.getElementById('playBtn'),a=document.createElement('a');
